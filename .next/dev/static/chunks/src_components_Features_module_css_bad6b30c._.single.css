@@ -1,0 +1,118 @@
+/* [project]/src/components/Features.module.css [app-client] (css) */
+.Features-module__zvCZ4q__features {
+  background: var(--color-bg-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.Features-module__zvCZ4q__features:before {
+  content: "";
+  pointer-events: none;
+  background: radial-gradient(#1f2fe60d 0%, #0000 70%);
+  border-radius: 50%;
+  width: 600px;
+  height: 600px;
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Features-module__zvCZ4q__header {
+  text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
+  margin-bottom: var(--space-10);
+}
+
+.Features-module__zvCZ4q__subtitle {
+  margin-inline: auto;
+}
+
+.Features-module__zvCZ4q__grid {
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+  display: grid;
+}
+
+@media (min-width: 640px) {
+  .Features-module__zvCZ4q__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .Features-module__zvCZ4q__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.Features-module__zvCZ4q__card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  transition: all var(--transition-base);
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+
+.Features-module__zvCZ4q__card:before {
+  content: "";
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  transform-origin: 0;
+  height: 3px;
+  transition: transform var(--transition-base);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  transform: scaleX(0);
+}
+
+.Features-module__zvCZ4q__card:hover {
+  box-shadow: 0 16px 48px var(--color-shadow-md);
+  border-color: #1f2fe633;
+  transform: translateY(-6px);
+}
+
+.Features-module__zvCZ4q__card:hover:before {
+  transform: scaleX(1);
+}
+
+.Features-module__zvCZ4q__card:hover .Features-module__zvCZ4q__iconWrap {
+  background: var(--color-primary);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.Features-module__zvCZ4q__iconWrap {
+  border-radius: var(--radius-md);
+  width: 56px;
+  height: 56px;
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+  transition: all var(--transition-base);
+  background: #1f2fe614;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.Features-module__zvCZ4q__cardTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-1);
+  letter-spacing: -.01em;
+  font-weight: 700;
+}
+
+.Features-module__zvCZ4q__cardDesc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+/*# sourceMappingURL=src_components_Features_module_css_bad6b30c._.single.css.map*/

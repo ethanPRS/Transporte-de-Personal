@@ -1,0 +1,113 @@
+/* [project]/src/components/CTA.module.css [app-client] (css) */
+.CTA-module__CdZh3q__cta {
+  background: var(--color-primary);
+  padding-block: var(--space-16);
+  position: relative;
+  overflow: hidden;
+}
+
+.CTA-module__CdZh3q__bgDecor {
+  pointer-events: none;
+  z-index: 0;
+  position: absolute;
+  inset: 0;
+}
+
+.CTA-module__CdZh3q__bgDecor svg {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.CTA-module__CdZh3q__inner {
+  z-index: 1;
+  text-align: center;
+  max-width: 700px;
+  margin-inline: auto;
+  position: relative;
+}
+
+.CTA-module__CdZh3q__eyebrow {
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  margin-bottom: var(--space-3);
+  font-weight: 600;
+  display: inline-block;
+}
+
+.CTA-module__CdZh3q__headline {
+  font-family: var(--font-heading);
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+  color: #fff;
+  letter-spacing: -.03em;
+  margin-bottom: var(--space-3);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.CTA-module__CdZh3q__accent {
+  color: var(--color-accent);
+}
+
+.CTA-module__CdZh3q__subtitle {
+  font-size: var(--text-lg);
+  color: #ffffffbf;
+  margin-bottom: var(--space-6);
+  max-width: 54ch;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+.CTA-module__CdZh3q__buttons {
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+  justify-content: center;
+  display: flex;
+}
+
+.CTA-module__CdZh3q__primaryBtn {
+  color: var(--color-primary);
+  background: #fff;
+  border-color: #fff;
+  font-weight: 700;
+}
+
+.CTA-module__CdZh3q__primaryBtn:hover {
+  background: #ffffffe6;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px #0003;
+}
+
+.CTA-module__CdZh3q__waBtn {
+  background: var(--color-whatsapp);
+  color: #fff;
+  border-color: var(--color-whatsapp);
+  font-weight: 700;
+}
+
+.CTA-module__CdZh3q__waBtn:hover {
+  background: var(--color-whatsapp-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px #25d36666;
+}
+
+.CTA-module__CdZh3q__trustRow {
+  justify-content: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  display: flex;
+}
+
+.CTA-module__CdZh3q__trustItem {
+  font-size: var(--text-sm);
+  color: #ffffffb3;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_components_CTA_module_css_bad6b30c._.single.css.map*/

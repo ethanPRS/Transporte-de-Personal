@@ -1,0 +1,56 @@
+/* [project]/src/components/WhatsAppFAB.module.css [app-client] (css) */
+.WhatsAppFAB-module__v3-Qoq__fab {
+  bottom: var(--space-5);
+  right: var(--space-5);
+  z-index: 1500;
+  background: var(--color-whatsapp);
+  color: #fff;
+  width: 56px;
+  height: 56px;
+  transition: box-shadow var(--transition-base);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  display: flex;
+  position: fixed;
+  box-shadow: 0 8px 24px #25d36673;
+}
+
+.WhatsAppFAB-module__v3-Qoq__fab:hover {
+  box-shadow: 0 12px 36px #25d3668c;
+}
+
+.WhatsAppFAB-module__v3-Qoq__pulse {
+  background: var(--color-whatsapp);
+  z-index: -1;
+  border-radius: 50%;
+  animation: 2.5s ease-out infinite WhatsAppFAB-module__v3-Qoq__fab-pulse;
+  position: absolute;
+  inset: 0;
+}
+
+@keyframes WhatsAppFAB-module__v3-Qoq__fab-pulse {
+  0% {
+    opacity: .7;
+    transform: scale(1);
+  }
+
+  70% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .WhatsAppFAB-module__v3-Qoq__pulse {
+    animation: none;
+  }
+}
+
+/*# sourceMappingURL=src_components_WhatsAppFAB_module_css_bad6b30c._.single.css.map*/

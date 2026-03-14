@@ -1,0 +1,138 @@
+/* [project]/src/components/Services.module.css [app-client] (css) */
+.Services-module__dpHhBa__services {
+  background: var(--color-bg);
+}
+
+.Services-module__dpHhBa__header {
+  text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
+  margin-bottom: var(--space-10);
+}
+
+.Services-module__dpHhBa__subtitle {
+  margin-inline: auto;
+}
+
+.Services-module__dpHhBa__grid {
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+  display: grid;
+}
+
+@media (min-width: 768px) {
+  .Services-module__dpHhBa__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.Services-module__dpHhBa__card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  transition: all var(--transition-base);
+  flex-direction: column;
+  display: flex;
+  position: relative;
+}
+
+.Services-module__dpHhBa__card:hover {
+  box-shadow: 0 20px 60px var(--color-shadow-md);
+  border-color: #1f2fe640;
+  transform: translateY(-6px);
+}
+
+.Services-module__dpHhBa__card:hover .Services-module__dpHhBa__iconWrap {
+  background: var(--accent, var(--color-primary));
+  color: #fff;
+}
+
+.Services-module__dpHhBa__badge {
+  top: var(--space-3);
+  right: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  background: #1f2fe61a;
+  border: 1px solid #1f2fe633;
+  padding: 3px 10px;
+  font-weight: 700;
+  position: absolute;
+}
+
+.Services-module__dpHhBa__iconWrap {
+  border-radius: var(--radius-lg);
+  width: 60px;
+  height: 60px;
+  color: var(--accent, var(--color-primary));
+  margin-bottom: var(--space-3);
+  transition: all var(--transition-base);
+  background: #1f2fe614;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.Services-module__dpHhBa__cardTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+  letter-spacing: -.02em;
+  font-weight: 700;
+}
+
+.Services-module__dpHhBa__cardDesc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+  flex: 1;
+  line-height: 1.75;
+}
+
+.Services-module__dpHhBa__highlights {
+  gap: var(--space-1);
+  margin-bottom: var(--space-5);
+  flex-direction: column;
+  display: flex;
+}
+
+.Services-module__dpHhBa__highlight {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  display: flex;
+}
+
+.Services-module__dpHhBa__highlight svg {
+  flex-shrink: 0;
+}
+
+.Services-module__dpHhBa__cta {
+  font-size: var(--text-sm);
+  color: var(--accent, var(--color-primary));
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  letter-spacing: .01em;
+  background: none;
+  border: none;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  font-weight: 700;
+  display: inline-flex;
+}
+
+.Services-module__dpHhBa__cta:hover {
+  opacity: .75;
+  gap: 10px;
+}
+
+/*# sourceMappingURL=src_components_Services_module_css_bad6b30c._.single.css.map*/

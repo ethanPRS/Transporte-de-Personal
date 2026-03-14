@@ -1,0 +1,199 @@
+/* [project]/src/components/QuoteModal.module.css [app-client] (css) */
+.QuoteModal-module__hqvR1a__overlay {
+  z-index: 2000;
+  padding: var(--space-3);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+.QuoteModal-module__hqvR1a__backdrop {
+  -webkit-backdrop-filter: blur(6px);
+  background: #0a0c1ea6;
+  position: absolute;
+  inset: 0;
+}
+
+.QuoteModal-module__hqvR1a__modal {
+  z-index: 1;
+  background: var(--color-bg);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 620px;
+  max-height: 92svh;
+  padding: var(--space-6);
+  position: relative;
+  overflow-y: auto;
+  box-shadow: 0 32px 80px #00000040;
+}
+
+.QuoteModal-module__hqvR1a__closeBtn {
+  top: var(--space-3);
+  right: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-secondary);
+  width: 36px;
+  height: 36px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  position: absolute;
+}
+
+.QuoteModal-module__hqvR1a__closeBtn:hover {
+  background: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.QuoteModal-module__hqvR1a__modalHeader {
+  margin-bottom: var(--space-5);
+}
+
+.QuoteModal-module__hqvR1a__modalTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--color-text-primary);
+  letter-spacing: -.02em;
+  margin-bottom: var(--space-1);
+  font-weight: 700;
+}
+
+.QuoteModal-module__hqvR1a__modalSubtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.QuoteModal-module__hqvR1a__form {
+  gap: var(--space-3);
+  flex-direction: column;
+  display: flex;
+}
+
+.QuoteModal-module__hqvR1a__formGrid {
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+  display: grid;
+}
+
+@media (min-width: 540px) {
+  .QuoteModal-module__hqvR1a__formGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.QuoteModal-module__hqvR1a__field {
+  flex-direction: column;
+  gap: 6px;
+  display: flex;
+}
+
+.QuoteModal-module__hqvR1a__fullWidth {
+  grid-column: 1 / -1;
+}
+
+.QuoteModal-module__hqvR1a__label {
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.QuoteModal-module__hqvR1a__input, .QuoteModal-module__hqvR1a__select, .QuoteModal-module__hqvR1a__textarea {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+  outline: none;
+  width: 100%;
+  padding: 12px 16px;
+}
+
+.QuoteModal-module__hqvR1a__input::placeholder, .QuoteModal-module__hqvR1a__textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.QuoteModal-module__hqvR1a__input:focus, .QuoteModal-module__hqvR1a__select:focus, .QuoteModal-module__hqvR1a__textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px #1f2fe61f;
+}
+
+.QuoteModal-module__hqvR1a__textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.QuoteModal-module__hqvR1a__select {
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%236B7280' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+}
+
+.QuoteModal-module__hqvR1a__submitBtn {
+  width: 100%;
+  font-size: var(--text-base);
+  margin-top: var(--space-1);
+  justify-content: center;
+  padding: 16px;
+}
+
+.QuoteModal-module__hqvR1a__submitBtn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.QuoteModal-module__hqvR1a__errorMsg {
+  color: #dc2626;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+  background: #dc26260f;
+  border: 1px solid #dc262633;
+}
+
+.QuoteModal-module__hqvR1a__successState {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  align-items: center;
+  gap: var(--space-3);
+  flex-direction: column;
+  display: flex;
+}
+
+.QuoteModal-module__hqvR1a__successIcon {
+  background: #1f2fe614;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 72px;
+  height: 72px;
+  display: flex;
+}
+
+.QuoteModal-module__hqvR1a__successState h2 {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--color-text-primary);
+  letter-spacing: -.02em;
+  font-weight: 700;
+}
+
+.QuoteModal-module__hqvR1a__successState p {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  max-width: 42ch;
+  line-height: 1.7;
+}
+
+/*# sourceMappingURL=src_components_QuoteModal_module_css_bad6b30c._.single.css.map*/
